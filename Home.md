@@ -1,8 +1,15 @@
 Welcome to the 7376222Cb131 wiki!
 ![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/181bca23-053d-4cce-9069-2fc3d921a08c)
+Node js
 ![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/8f31f089-e0df-483b-9411-c658ca327263)
+Angular
 ![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/422447a3-2a46-4400-b3c4-6e00028340ed)
+Angular FirstApp
 ![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/37ff7485-4e09-4630-bb30-e33299050437)
+Express js
 ![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/796f6239-1ba7-43f9-9699-f3fae46a8be7)
+Mongo Db
+![image](https://github.com/megavarnan07/7376222Cb131/assets/123814992/e6374b06-78db-4ff9-b5fa-36c2a3965828)
+
 
 
